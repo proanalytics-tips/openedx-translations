@@ -2,14 +2,14 @@
 # Copyright (C) 2026 EdX
 # This file is distributed under the GNU AFFERO GENERAL PUBLIC LICENSE.
 # EdX Team <info@edx.org>, 2026.
-# 
+#
 # Translators:
 # Alexandra Nabokina <alexandra.nabokina@raccoongang.com>, 2024
 # Brian Smith, 2024
 # Nathan Robertson, 2024
 # Anastasiia Bondarenko <anastasiia.bondarenko@raccoongang.com>, 2025
 # Gerardo Núñez, 2026
-# 
+#
 msgid ""
 msgstr ""
 "Project-Id-Version: 0.1a\n"
@@ -705,7 +705,7 @@ msgstr "Перейти на початок"
 
 #: public/js/drag_and_drop.js:472
 msgid "Reset"
-msgstr "Зкинути"
+msgstr "Скинути"
 
 #: public/js/drag_and_drop.js:506 public/js/drag_and_drop.js:1243
 msgid "Some of your answers were not correct."
